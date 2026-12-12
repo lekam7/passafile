@@ -1,0 +1,7 @@
+﻿impostazioni.json
+_pagine_in_arrivo/
+__pycache__/
+build/
+dist/
+*.spec
+*.exe
